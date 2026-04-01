@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Table</title>
+<style>
+    body {
+        background-color: #d6e8c5;
+        font-family: Arial, sans-serif;
+    }
+
+    .table-container {
+        width: 700px;
+        margin: 40px auto;
+        border: 2px solid #555;
+        padding: 5px;
+        background-color: #cfe3b4;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    th {
+        background-color: #8bc34a;
+        color: black;
+        font-weight: bold;
+        padding: 10px;
+        border: 2px solid #555;
+        text-align: left;
+    }
+
+    td {
+        padding: 10px;
+        border: 2px solid #555;
+        background-color: #dcedc8;
+    }
+
+    tr:nth-child(even) td {
+        background-color: #c5e1a5;
+    }
+</style>
+</head>
+<body>
+
+<div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>PRODUCT ID</th>
+                <th>PRODUCT NAME</th>
+                <th>PRODUCT QUALITY</th>
+                <th>PRODUCT QUANTITY</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Wheat</td>
+                <td>Good</td>
+                <td>200 Bages</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Rice</td>
+                <td>Good</td>
+                <td>250 Bages</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Shugar</td>
+                <td>Good</td>
+                <td>200 Bages</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Shugar</td>
+                <td>Good</td>
+                <td>200 Bages</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Shugar</td>
+                <td>Good</td>
+                <td>200 Bages</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Shugar</td>
+                <td>Good</td>
+                <td>200 Bages</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
